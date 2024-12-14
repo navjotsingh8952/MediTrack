@@ -1,3 +1,29 @@
 <resources>
     <string name="app_name">MediTrack</string>
+    <string name="doctor">Doctor</string>
+    <string name="patient">Patient</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="name">Name</string>
+    <string name="register">Register</string>
+    <string name="already_have_an_account_login">Already have an account? Login</string>
+    <string name="register_as">Register as</string>
+    <string name="add_appointment">Add appointment</string>
+    <string name="logout">Logout</string>
+    <string name="symptoms_s">Symptoms: %s</string>
+    <string name="diagnosis_s">Diagnosis: %s</string>
+    <string name="prescription_s">Prescription: %s</string>
+    <string name="created_at_s">Created at: %s</string>
+    <string name="phone_number">Phone number</string>
+    <string name="dispense_medicine">Dispense medicine</string>
+    <string name="create_a_prescription">Create a prescription</string>
+    <string name="create">Create</string>
+    <string name="patient_details">Patient details</string>
+    <string name="diagnose">Diagnose</string>
+    <string name="historical_data">Historical Data</string>
+    <string name="symptoms">Symptoms</string>
+    <string name="diagnosis">Diagnosis</string>
+    <string name="prescription">Prescription</string>
+    <string name="save">Save</string>
+    <string name="get_medicine_from_vending_machine">Get medicine from Vending Machine</string>
 </resources>
